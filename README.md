@@ -34,7 +34,7 @@ Installation
 
 Clone the repository:
 
-git clone 
+git clone https://github.com/badhmesh2-gif/Gene-to-Protein--Explorer.git
 cd Gene-to-Protein-Explorer
 
 Create and activate a virtual environment:
